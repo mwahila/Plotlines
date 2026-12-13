@@ -18,18 +18,25 @@ Plotlines also includes light and dark modes and a collapsible navigation toolba
 
 ## Saving and exporting
 
-Story data saves locally in your browser. Use **Export → Plotlines Backup (.plot)** to save a copy you can restore with **Import**. 
-
-Use **Export → OpenDocument Manuscript (.odt)** to download scene drafts with chapter and scene titles and rich-text formatting.
+Story data saves locally in your browser. Use **Export → Plotlines Backup (.plot)** to save a copy you can restore with **Import**. Use **Export → OpenDocument Manuscript (.odt)** to download scene drafts with chapter and scene titles and rich-text formatting.
 
 If you change browsers or move to a different site address, export a `.plot` backup first and import it at the new location.
+
+## Project files
+
+| File | Contents |
+| --- | --- |
+| `index.html` | Page layout, navigation, and dialogs |
+| `styles.css` | Responsive layout, themes, and animations |
+| `app.js` | Story data, views, editors, and import and export logic |
+| `favicon.svg` | Plotlines notebook icon |
 
 ## Self-hosting
 
 Plotlines is a static web app. It runs without a backend, database, or build step.
 
-1. Put `index.html` and `favicon.svg` together in your static host’s publishing directory.
-2. For GitHub Pages, place both files in the repository root and select **Settings → Pages → Deploy from a branch**. Choose **main** and **/(root)**, then save.
+1. Upload all five files listed above to the root of your GitHub repository.
+2. In your repository, select **Settings → Pages → Deploy from a branch**. Choose **main** and **/(root)**, then save.
 3. Open the published URL. To migrate an existing story, import your `.plot` backup from within Plotlines.
 
 Keep personal story backups out of the published repository.
